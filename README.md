@@ -4,6 +4,11 @@ A clean, zero-injection **Alt-shortcut cheat system** and printable reference sh
 
 > **Disclaimer:** This repository contains **only** the Python cheat-launcher scripts and cheat-code reference docs. No copyrighted GTA: Vice City game files, executables, assets, or third-party DLL mods are included. You must own a copy of GTA: Vice City for PC.
 
+## Download
+
+- **[Download `Prudhvi-Cheat-Codes-For-GTA-v1.0.zip`](https://github.com/rockstar-prudhviraj/prudhvi-cheat-codes-for-gta/releases/latest/download/Prudhvi-Cheat-Codes-For-GTA-v1.0.zip)** — ready-to-extract package (scripts + launcher + 2-page printable PDF & TXT cheat sheets)
+- [View all releases](https://github.com/rockstar-prudhviraj/prudhvi-cheat-codes-for-gta/releases)
+
 ---
 
 ## Features
