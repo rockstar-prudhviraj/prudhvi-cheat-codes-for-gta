@@ -1,0 +1,101 @@
+==============================================================================
+  GRAND THEFT AUTO: VICE CITY  -  ALL 57 CHEAT CODE SHORTCUTS
+==============================================================================
+  Alt + Letter: 26   |   Alt + Number: 10   |   Alt + Shift + Letter: 21
+
+  HOW TO USE:
+  - Launch the game using your Desktop 'gta-vc.exe' shortcut (now auto-opens
+    LaunchVC_With_Cheats.bat) or double-click LaunchVC_With_Cheats.bat.
+  - During gameplay, press any shortcut below (a short beep confirms it).
+  - You can also type the cheat code directly on your keyboard (no Enter).
+  - Note: GTA Vice City has no built-in money cheat. San Andreas codes
+    (HESOYAM, AEZAKMI, BAGUVIX, FULLCLIP, ROCKETMAN) do not exist in VC.
+
+------------------------------------------------------------------------------
+  HEALTH & ARMOR  (4)
+------------------------------------------------------------------------------
+  Alt+H         ASPIRINE                    Full Health (also repairs current vehicle)
+  Alt+A         PRECIOUSPROTECTION          Full Armor
+  Alt+Shift+S   ICANTTAKEITANYMORE          Commit Suicide
+  Alt+Shift+E   CERTAINDEATH                Smoke a cigarette
+
+------------------------------------------------------------------------------
+  WEAPONS  (3)
+------------------------------------------------------------------------------
+  Alt+1         THUGSTOOLS                  Weapon Set 1 (Light / Thug weapons)
+  Alt+2         PROFESSIONALTOOLS           Weapon Set 2 (Medium / Professional weapons)
+  Alt+3         NUTTERTOOLS                 Weapon Set 3 (Heavy / Minigun, RPG, etc.)
+
+------------------------------------------------------------------------------
+  WANTED & LAW  (3)
+------------------------------------------------------------------------------
+  Alt+L         LEAVEMEALONE                Clear / Lower Wanted Level
+  Alt+U         YOUWONTTAKEMEALIVE          Raise Wanted Level (+2 stars)
+  Alt+Shift+C   CHASESTAT                   Show Media Attention Level (at 2+ stars)
+
+------------------------------------------------------------------------------
+  VEHICLES  (20)
+------------------------------------------------------------------------------
+  Alt+T         PANZER                      Spawn Rhino Tank
+  Alt+S         GETTHEREFAST                Spawn Sabre Turbo
+  Alt+R         GETTHEREVERYFASTINDEED      Spawn Hotring Racer
+  Alt+Q         GETTHEREAMAZINGLYFAST       Spawn Hotring Racer #2
+  Alt+V         TRAVELINSTYLE               Spawn Bloodring Banger
+  Alt+Shift+G   GETTHEREQUICKLY             Spawn Bloodring Banger (alt)
+  Alt+D         THELASTRIDE                 Spawn Romero's Hearse
+  Alt+C         ROCKANDROLLCAR              Spawn Love Fist Limo
+  Alt+J         RUBBISHCAR                  Spawn Trashmaster
+  Alt+K         BETTERTHANWALKING           Spawn Caddy (Golf Cart)
+  Alt+W         SEAWAYS                     Cars drive on water (toggle)
+  Alt+F         COMEFLYWITHME               Cars fly / low gravity (toggle)
+  Alt+G         GRIPISEVERYTHING            Perfect handling & car jump (horn) (toggle)
+  Alt+B         BIGBANG                     Blow up all nearby vehicles
+  Alt+I         WHEELSAREALLINEED           Invisible cars / wheels only (toggle)
+  Alt+N         GREENLIGHT                  All traffic lights stay green
+  Alt+P         AHAIRDRESSERSCAR            All traffic turns pink
+  Alt+X         IWANTITPAINTEDBLACK         All traffic turns black
+  Alt+Shift+A   AIRSHIP                     Fast boats can fly (toggle)
+  Alt+Shift+B   LOADSOFLITTLETHINGS         Bigger wheels on sports cars (toggle)
+
+------------------------------------------------------------------------------
+  WEATHER & TIME  (8)
+------------------------------------------------------------------------------
+  Alt+E         APLEASANTDAY                Sunny / clear weather
+  Alt+4         ALOVELYDAY                  Very sunny weather
+  Alt+5         ABITDRIEG                   Cloudy / overcast weather
+  Alt+O         CATSANDDOGS                 Stormy / rainy weather
+  Alt+6         CANTSEEATHING               Foggy weather
+  Alt+7         LIFEISPASSINGMEBY           Speed up game clock
+  Alt+Y         ONSPEED                     Faster gameplay speed
+  Alt+Z         BOOOOOORING                 Slower gameplay speed
+
+------------------------------------------------------------------------------
+  WORLD & TRAFFIC  (7)
+------------------------------------------------------------------------------
+  Alt+M         FANNYMAGNET                 Women follow Tommy (toggle)
+  Alt+8         FIGHTFIGHTFIGHT             Pedestrian riot
+  Alt+9         OURGODGIVENRIGHTTOBEARARMS  Pedestrians carry weapons
+  Alt+Shift+M   MIAMITRAFFIC                Aggressive drivers
+  Alt+Shift+N   NOBODYLIKESME               Pedestrians attack Tommy
+  Alt+Shift+W   CHICKSWITHGUNS              Women carry weapons
+  Alt+Shift+H   HOPINGIRL                   Nearby pedestrians hop in your car
+
+------------------------------------------------------------------------------
+  OUTFITS & SKINS  (10)
+------------------------------------------------------------------------------
+  Alt+0         STILLLIKEDRESSINGUP         Change player skin randomly
+  Alt+Shift+L   LOOKLIKELANCE               Play as Lance Vance
+  Alt+Shift+Y   MYSONISALAWYER              Play as Ken Rosenberg
+  Alt+Shift+K   ILOOKLIKEHILARY             Play as Hilary King
+  Alt+Shift+J   ROCKANDROLLMAN              Play as Jezz Torrent (Love Fist)
+  Alt+Shift+O   ONEARMEDBANDIT              Play as Phil Cassidy
+  Alt+Shift+I   IDONTHAVETHEMONEYSONNY      Play as Sonny Forelli
+  Alt+Shift+F   FOXYLITTLETHING             Play as Mercedes Cortez
+  Alt+Shift+V   WELOVEOURDICK               Play as Dick (Love Fist)
+  Alt+Shift+R   CHEATSHAVEBEENCRACKED       Play as Ricardo Diaz
+
+------------------------------------------------------------------------------
+  FUN & MISC  (2)
+------------------------------------------------------------------------------
+  Alt+Shift+D   DEEPFRIEDMARSBARS           Tommy becomes fat
+  Alt+Shift+P   PROGRAMMER                  Tommy gets skinny arms & legs
