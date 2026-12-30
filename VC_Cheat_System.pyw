@@ -1,7 +1,7 @@
 """
 GTA Vice City - Cheat Code System (v1.1 & v1.0 Compatible)
 Zero-injection external cheat launcher using Win32 SendInput hardware scan codes
-and RegisterHotKey (Alt + Letter / Alt + Digit / Alt + Shift + Letter) for all 57 cheats.
+and RegisterHotKey (Ctrl + Letter / Ctrl + Digit / Ctrl + Shift + Letter) for all 57 cheats.
 """
 
 import ctypes
@@ -18,92 +18,92 @@ try:
 except ImportError:
     winsound = None
 
-MOD_ALT = 0x0001
+MOD_CONTROL = 0x0002
 MOD_SHIFT = 0x0004
 MOD_NOREPEAT = 0x4000
 
 # ---------------------------------------------------------------------------
 # All 57 native GTA Vice City PC cheat codes verified inside gta-vc.exe
 # Format: (code, effect, category, hotkey_label, hk_mods, hk_vk)
-#   - 26 single-key Alt+Letter shortcuts (most popular cheats)
-#   - 10 single-key Alt+Digit shortcuts (weapons, weather, world)
-#   - 21 Alt+Shift+Letter shortcuts (skins & extra cheats)
+#   - 26 single-key Ctrl+Letter shortcuts (most popular cheats)
+#   - 10 single-key Ctrl+Digit shortcuts (weapons, weather, world)
+#   - 21 Ctrl+Shift+Letter shortcuts (skins & extra cheats)
 # ---------------------------------------------------------------------------
 CHEATS = [
     # Health & Armor
-    ("ASPIRINE", "Full Health (also repairs current vehicle)", "Health & Armor", "Alt+H", MOD_ALT, ord("H")),
-    ("PRECIOUSPROTECTION", "Full Armor", "Health & Armor", "Alt+A", MOD_ALT, ord("A")),
-    ("ICANTTAKEITANYMORE", "Commit Suicide", "Health & Armor", "Alt+Shift+S", MOD_ALT | MOD_SHIFT, ord("S")),
-    ("CERTAINDEATH", "Smoke a cigarette", "Health & Armor", "Alt+Shift+E", MOD_ALT | MOD_SHIFT, ord("E")),
+    ("ASPIRINE", "Full Health (also repairs current vehicle)", "Health & Armor", "Ctrl+H", MOD_CONTROL, ord("H")),
+    ("PRECIOUSPROTECTION", "Full Armor", "Health & Armor", "Ctrl+A", MOD_CONTROL, ord("A")),
+    ("ICANTTAKEITANYMORE", "Commit Suicide", "Health & Armor", "Ctrl+Shift+S", MOD_CONTROL | MOD_SHIFT, ord("S")),
+    ("CERTAINDEATH", "Smoke a cigarette", "Health & Armor", "Ctrl+Shift+E", MOD_CONTROL | MOD_SHIFT, ord("E")),
 
     # Weapons
-    ("THUGSTOOLS", "Weapon Set 1 (Light / Thug weapons)", "Weapons", "Alt+1", MOD_ALT, ord("1")),
-    ("PROFESSIONALTOOLS", "Weapon Set 2 (Medium / Professional weapons)", "Weapons", "Alt+2", MOD_ALT, ord("2")),
-    ("NUTTERTOOLS", "Weapon Set 3 (Heavy / Minigun, RPG, etc.)", "Weapons", "Alt+3", MOD_ALT, ord("3")),
+    ("THUGSTOOLS", "Weapon Set 1 (Light / Thug weapons)", "Weapons", "Ctrl+1", MOD_CONTROL, ord("1")),
+    ("PROFESSIONALTOOLS", "Weapon Set 2 (Medium / Professional weapons)", "Weapons", "Ctrl+2", MOD_CONTROL, ord("2")),
+    ("NUTTERTOOLS", "Weapon Set 3 (Heavy / Minigun, RPG, etc.)", "Weapons", "Ctrl+3", MOD_CONTROL, ord("3")),
 
     # Wanted & Law
-    ("LEAVEMEALONE", "Clear / Lower Wanted Level", "Wanted & Law", "Alt+L", MOD_ALT, ord("L")),
-    ("YOUWONTTAKEMEALIVE", "Raise Wanted Level (+2 stars)", "Wanted & Law", "Alt+U", MOD_ALT, ord("U")),
-    ("CHASESTAT", "Show Media Attention Level (at 2+ stars)", "Wanted & Law", "Alt+Shift+C", MOD_ALT | MOD_SHIFT, ord("C")),
+    ("LEAVEMEALONE", "Clear / Lower Wanted Level", "Wanted & Law", "Ctrl+L", MOD_CONTROL, ord("L")),
+    ("YOUWONTTAKEMEALIVE", "Raise Wanted Level (+2 stars)", "Wanted & Law", "Ctrl+U", MOD_CONTROL, ord("U")),
+    ("CHASESTAT", "Show Media Attention Level (at 2+ stars)", "Wanted & Law", "Ctrl+Shift+C", MOD_CONTROL | MOD_SHIFT, ord("C")),
 
     # Vehicles (Spawning)
-    ("PANZER", "Spawn Rhino Tank", "Vehicles", "Alt+T", MOD_ALT, ord("T")),
-    ("GETTHEREFAST", "Spawn Sabre Turbo", "Vehicles", "Alt+S", MOD_ALT, ord("S")),
-    ("GETTHEREVERYFASTINDEED", "Spawn Hotring Racer", "Vehicles", "Alt+R", MOD_ALT, ord("R")),
-    ("GETTHEREAMAZINGLYFAST", "Spawn Hotring Racer #2", "Vehicles", "Alt+Q", MOD_ALT, ord("Q")),
-    ("TRAVELINSTYLE", "Spawn Bloodring Banger", "Vehicles", "Alt+V", MOD_ALT, ord("V")),
-    ("GETTHEREQUICKLY", "Spawn Bloodring Banger (alt)", "Vehicles", "Alt+Shift+G", MOD_ALT | MOD_SHIFT, ord("G")),
-    ("THELASTRIDE", "Spawn Romero's Hearse", "Vehicles", "Alt+D", MOD_ALT, ord("D")),
-    ("ROCKANDROLLCAR", "Spawn Love Fist Limo", "Vehicles", "Alt+C", MOD_ALT, ord("C")),
-    ("RUBBISHCAR", "Spawn Trashmaster", "Vehicles", "Alt+J", MOD_ALT, ord("J")),
-    ("BETTERTHANWALKING", "Spawn Caddy (Golf Cart)", "Vehicles", "Alt+K", MOD_ALT, ord("K")),
+    ("PANZER", "Spawn Rhino Tank", "Vehicles", "Ctrl+T", MOD_CONTROL, ord("T")),
+    ("GETTHEREFAST", "Spawn Sabre Turbo", "Vehicles", "Ctrl+S", MOD_CONTROL, ord("S")),
+    ("GETTHEREVERYFASTINDEED", "Spawn Hotring Racer", "Vehicles", "Ctrl+R", MOD_CONTROL, ord("R")),
+    ("GETTHEREAMAZINGLYFAST", "Spawn Hotring Racer #2", "Vehicles", "Ctrl+Q", MOD_CONTROL, ord("Q")),
+    ("TRAVELINSTYLE", "Spawn Bloodring Banger", "Vehicles", "Ctrl+V", MOD_CONTROL, ord("V")),
+    ("GETTHEREQUICKLY", "Spawn Bloodring Banger (alt)", "Vehicles", "Ctrl+Shift+G", MOD_CONTROL | MOD_SHIFT, ord("G")),
+    ("THELASTRIDE", "Spawn Romero's Hearse", "Vehicles", "Ctrl+D", MOD_CONTROL, ord("D")),
+    ("ROCKANDROLLCAR", "Spawn Love Fist Limo", "Vehicles", "Ctrl+C", MOD_CONTROL, ord("C")),
+    ("RUBBISHCAR", "Spawn Trashmaster", "Vehicles", "Ctrl+J", MOD_CONTROL, ord("J")),
+    ("BETTERTHANWALKING", "Spawn Caddy (Golf Cart)", "Vehicles", "Ctrl+K", MOD_CONTROL, ord("K")),
 
     # Vehicles (Modifiers)
-    ("SEAWAYS", "Cars drive on water (toggle)", "Vehicles", "Alt+W", MOD_ALT, ord("W")),
-    ("COMEFLYWITHME", "Cars fly / low gravity (toggle)", "Vehicles", "Alt+F", MOD_ALT, ord("F")),
-    ("GRIPISEVERYTHING", "Perfect handling & car jump (horn) (toggle)", "Vehicles", "Alt+G", MOD_ALT, ord("G")),
-    ("BIGBANG", "Blow up all nearby vehicles", "Vehicles", "Alt+B", MOD_ALT, ord("B")),
-    ("WHEELSAREALLINEED", "Invisible cars / wheels only (toggle)", "Vehicles", "Alt+I", MOD_ALT, ord("I")),
-    ("GREENLIGHT", "All traffic lights stay green", "Vehicles", "Alt+N", MOD_ALT, ord("N")),
-    ("AHAIRDRESSERSCAR", "All traffic turns pink", "Vehicles", "Alt+P", MOD_ALT, ord("P")),
-    ("IWANTITPAINTEDBLACK", "All traffic turns black", "Vehicles", "Alt+X", MOD_ALT, ord("X")),
-    ("AIRSHIP", "Fast boats can fly (toggle)", "Vehicles", "Alt+Shift+A", MOD_ALT | MOD_SHIFT, ord("A")),
-    ("LOADSOFLITTLETHINGS", "Bigger wheels on sports cars (toggle)", "Vehicles", "Alt+Shift+B", MOD_ALT | MOD_SHIFT, ord("B")),
+    ("SEAWAYS", "Cars drive on water (toggle)", "Vehicles", "Ctrl+W", MOD_CONTROL, ord("W")),
+    ("COMEFLYWITHME", "Cars fly / low gravity (toggle)", "Vehicles", "Ctrl+F", MOD_CONTROL, ord("F")),
+    ("GRIPISEVERYTHING", "Perfect handling & car jump (horn) (toggle)", "Vehicles", "Ctrl+G", MOD_CONTROL, ord("G")),
+    ("BIGBANG", "Blow up all nearby vehicles", "Vehicles", "Ctrl+B", MOD_CONTROL, ord("B")),
+    ("WHEELSAREALLINEED", "Invisible cars / wheels only (toggle)", "Vehicles", "Ctrl+I", MOD_CONTROL, ord("I")),
+    ("GREENLIGHT", "All traffic lights stay green", "Vehicles", "Ctrl+N", MOD_CONTROL, ord("N")),
+    ("AHAIRDRESSERSCAR", "All traffic turns pink", "Vehicles", "Ctrl+P", MOD_CONTROL, ord("P")),
+    ("IWANTITPAINTEDBLACK", "All traffic turns black", "Vehicles", "Ctrl+X", MOD_CONTROL, ord("X")),
+    ("AIRSHIP", "Fast boats can fly (toggle)", "Vehicles", "Ctrl+Shift+A", MOD_CONTROL | MOD_SHIFT, ord("A")),
+    ("LOADSOFLITTLETHINGS", "Bigger wheels on sports cars (toggle)", "Vehicles", "Ctrl+Shift+B", MOD_CONTROL | MOD_SHIFT, ord("B")),
 
     # Weather & Time
-    ("APLEASANTDAY", "Sunny / clear weather", "Weather & Time", "Alt+E", MOD_ALT, ord("E")),
-    ("ALOVELYDAY", "Very sunny weather", "Weather & Time", "Alt+4", MOD_ALT, ord("4")),
-    ("ABITDRIEG", "Cloudy / overcast weather", "Weather & Time", "Alt+5", MOD_ALT, ord("5")),
-    ("CATSANDDOGS", "Stormy / rainy weather", "Weather & Time", "Alt+O", MOD_ALT, ord("O")),
-    ("CANTSEEATHING", "Foggy weather", "Weather & Time", "Alt+6", MOD_ALT, ord("6")),
-    ("LIFEISPASSINGMEBY", "Speed up game clock", "Weather & Time", "Alt+7", MOD_ALT, ord("7")),
-    ("ONSPEED", "Faster gameplay speed", "Weather & Time", "Alt+Y", MOD_ALT, ord("Y")),
-    ("BOOOOOORING", "Slower gameplay speed", "Weather & Time", "Alt+Z", MOD_ALT, ord("Z")),
+    ("APLEASANTDAY", "Sunny / clear weather", "Weather & Time", "Ctrl+E", MOD_CONTROL, ord("E")),
+    ("ALOVELYDAY", "Very sunny weather", "Weather & Time", "Ctrl+4", MOD_CONTROL, ord("4")),
+    ("ABITDRIEG", "Cloudy / overcast weather", "Weather & Time", "Ctrl+5", MOD_CONTROL, ord("5")),
+    ("CATSANDDOGS", "Stormy / rainy weather", "Weather & Time", "Ctrl+O", MOD_CONTROL, ord("O")),
+    ("CANTSEEATHING", "Foggy weather", "Weather & Time", "Ctrl+6", MOD_CONTROL, ord("6")),
+    ("LIFEISPASSINGMEBY", "Speed up game clock", "Weather & Time", "Ctrl+7", MOD_CONTROL, ord("7")),
+    ("ONSPEED", "Faster gameplay speed", "Weather & Time", "Ctrl+Y", MOD_CONTROL, ord("Y")),
+    ("BOOOOOORING", "Slower gameplay speed", "Weather & Time", "Ctrl+Z", MOD_CONTROL, ord("Z")),
 
     # World & Traffic / Pedestrians
-    ("FANNYMAGNET", "Women follow Tommy (toggle)", "World & Traffic", "Alt+M", MOD_ALT, ord("M")),
-    ("FIGHTFIGHTFIGHT", "Pedestrian riot", "World & Traffic", "Alt+8", MOD_ALT, ord("8")),
-    ("OURGODGIVENRIGHTTOBEARARMS", "Pedestrians carry weapons", "World & Traffic", "Alt+9", MOD_ALT, ord("9")),
-    ("MIAMITRAFFIC", "Aggressive drivers", "World & Traffic", "Alt+Shift+M", MOD_ALT | MOD_SHIFT, ord("M")),
-    ("NOBODYLIKESME", "Pedestrians attack Tommy", "World & Traffic", "Alt+Shift+N", MOD_ALT | MOD_SHIFT, ord("N")),
-    ("CHICKSWITHGUNS", "Women carry weapons", "World & Traffic", "Alt+Shift+W", MOD_ALT | MOD_SHIFT, ord("W")),
-    ("HOPINGIRL", "Nearby pedestrians hop in your car", "World & Traffic", "Alt+Shift+H", MOD_ALT | MOD_SHIFT, ord("H")),
+    ("FANNYMAGNET", "Women follow Tommy (toggle)", "World & Traffic", "Ctrl+M", MOD_CONTROL, ord("M")),
+    ("FIGHTFIGHTFIGHT", "Pedestrian riot", "World & Traffic", "Ctrl+8", MOD_CONTROL, ord("8")),
+    ("OURGODGIVENRIGHTTOBEARARMS", "Pedestrians carry weapons", "World & Traffic", "Ctrl+9", MOD_CONTROL, ord("9")),
+    ("MIAMITRAFFIC", "Aggressive drivers", "World & Traffic", "Ctrl+Shift+M", MOD_CONTROL | MOD_SHIFT, ord("M")),
+    ("NOBODYLIKESME", "Pedestrians attack Tommy", "World & Traffic", "Ctrl+Shift+N", MOD_CONTROL | MOD_SHIFT, ord("N")),
+    ("CHICKSWITHGUNS", "Women carry weapons", "World & Traffic", "Ctrl+Shift+W", MOD_CONTROL | MOD_SHIFT, ord("W")),
+    ("HOPINGIRL", "Nearby pedestrians hop in your car", "World & Traffic", "Ctrl+Shift+H", MOD_CONTROL | MOD_SHIFT, ord("H")),
 
     # Outfits & Skins
-    ("STILLLIKEDRESSINGUP", "Change player skin randomly", "Outfits & Skins", "Alt+0", MOD_ALT, ord("0")),
-    ("LOOKLIKELANCE", "Play as Lance Vance", "Outfits & Skins", "Alt+Shift+L", MOD_ALT | MOD_SHIFT, ord("L")),
-    ("MYSONISALAWYER", "Play as Ken Rosenberg", "Outfits & Skins", "Alt+Shift+Y", MOD_ALT | MOD_SHIFT, ord("Y")),
-    ("ILOOKLIKEHILARY", "Play as Hilary King", "Outfits & Skins", "Alt+Shift+K", MOD_ALT | MOD_SHIFT, ord("K")),
-    ("ROCKANDROLLMAN", "Play as Jezz Torrent (Love Fist)", "Outfits & Skins", "Alt+Shift+J", MOD_ALT | MOD_SHIFT, ord("J")),
-    ("ONEARMEDBANDIT", "Play as Phil Cassidy", "Outfits & Skins", "Alt+Shift+O", MOD_ALT | MOD_SHIFT, ord("O")),
-    ("IDONTHAVETHEMONEYSONNY", "Play as Sonny Forelli", "Outfits & Skins", "Alt+Shift+I", MOD_ALT | MOD_SHIFT, ord("I")),
-    ("FOXYLITTLETHING", "Play as Mercedes Cortez", "Outfits & Skins", "Alt+Shift+F", MOD_ALT | MOD_SHIFT, ord("F")),
-    ("WELOVEOURDICK", "Play as Dick (Love Fist)", "Outfits & Skins", "Alt+Shift+V", MOD_ALT | MOD_SHIFT, ord("V")),
-    ("CHEATSHAVEBEENCRACKED", "Play as Ricardo Diaz", "Outfits & Skins", "Alt+Shift+R", MOD_ALT | MOD_SHIFT, ord("R")),
+    ("STILLLIKEDRESSINGUP", "Change player skin randomly", "Outfits & Skins", "Ctrl+0", MOD_CONTROL, ord("0")),
+    ("LOOKLIKELANCE", "Play as Lance Vance", "Outfits & Skins", "Ctrl+Shift+L", MOD_CONTROL | MOD_SHIFT, ord("L")),
+    ("MYSONISALAWYER", "Play as Ken Rosenberg", "Outfits & Skins", "Ctrl+Shift+Y", MOD_CONTROL | MOD_SHIFT, ord("Y")),
+    ("ILOOKLIKEHILARY", "Play as Hilary King", "Outfits & Skins", "Ctrl+Shift+K", MOD_CONTROL | MOD_SHIFT, ord("K")),
+    ("ROCKANDROLLMAN", "Play as Jezz Torrent (Love Fist)", "Outfits & Skins", "Ctrl+Shift+J", MOD_CONTROL | MOD_SHIFT, ord("J")),
+    ("ONEARMEDBANDIT", "Play as Phil Cassidy", "Outfits & Skins", "Ctrl+Shift+O", MOD_CONTROL | MOD_SHIFT, ord("O")),
+    ("IDONTHAVETHEMONEYSONNY", "Play as Sonny Forelli", "Outfits & Skins", "Ctrl+Shift+I", MOD_CONTROL | MOD_SHIFT, ord("I")),
+    ("FOXYLITTLETHING", "Play as Mercedes Cortez", "Outfits & Skins", "Ctrl+Shift+F", MOD_CONTROL | MOD_SHIFT, ord("F")),
+    ("WELOVEOURDICK", "Play as Dick (Love Fist)", "Outfits & Skins", "Ctrl+Shift+V", MOD_CONTROL | MOD_SHIFT, ord("V")),
+    ("CHEATSHAVEBEENCRACKED", "Play as Ricardo Diaz", "Outfits & Skins", "Ctrl+Shift+R", MOD_CONTROL | MOD_SHIFT, ord("R")),
 
     # Fun & Misc
-    ("DEEPFRIEDMARSBARS", "Tommy becomes fat", "Fun & Misc", "Alt+Shift+D", MOD_ALT | MOD_SHIFT, ord("D")),
-    ("PROGRAMMER", "Tommy gets skinny arms & legs", "Fun & Misc", "Alt+Shift+P", MOD_ALT | MOD_SHIFT, ord("P")),
+    ("DEEPFRIEDMARSBARS", "Tommy becomes fat", "Fun & Misc", "Ctrl+Shift+D", MOD_CONTROL | MOD_SHIFT, ord("D")),
+    ("PROGRAMMER", "Tommy gets skinny arms & legs", "Fun & Misc", "Ctrl+Shift+P", MOD_CONTROL | MOD_SHIFT, ord("P")),
 ]
 
 # Build hotkey table: (id, label, mods, vk, code)
@@ -414,7 +414,7 @@ class HotkeyManager:
 class CheatSystemApp:
     def __init__(self, root: tk.Tk):
         self.root = root
-        self.root.title("GTA Vice City - Alt+Letter Cheat System (57/57 Cheats)")
+        self.root.title("GTA Vice City - Ctrl+Letter Cheat System (57/57 Cheats)")
         self.root.geometry("860x640")
         self.root.minsize(740, 520)
         self.root.configure(bg="#14111d")
@@ -468,14 +468,14 @@ class CheatSystemApp:
 
         tk.Label(
             title_frame,
-            text="VICE CITY ALT+LETTER CHEAT SYSTEM",
+            text="VICE CITY CTRL+LETTER CHEAT SYSTEM",
             font=("Segoe UI", 14, "bold"),
             fg="#ff4fa8",
             bg="#1f1630",
         ).pack(anchor="w")
         tk.Label(
             title_frame,
-            text="All 57 verified PC cheats mapped: Alt+A..Z  •  Alt+1..0  •  Alt+Shift+Letter  •  Works on v1.1 & v1.0",
+            text="All 57 verified PC cheats mapped: Ctrl+A..Z  •  Ctrl+1..0  •  Ctrl+Shift+Letter  •  Works on v1.1 & v1.0",
             font=("Segoe UI", 8),
             fg="#b6a9cc",
             bg="#1f1630",
@@ -636,7 +636,7 @@ class CheatSystemApp:
 
         tk.Label(
             footer,
-            text="Quick: Alt+H Health • Alt+A Armor • Alt+L Clear Wanted • Alt+T Tank • Alt+W Water • Alt+F Fly • Alt+B Boom • Alt+1/2/3 Weapons",
+            text="Quick: Ctrl+H Health • Ctrl+A Armor • Ctrl+L Clear Wanted • Ctrl+T Tank • Ctrl+W Water • Ctrl+F Fly • Ctrl+B Boom • Ctrl+1/2/3 Weapons",
             fg="#c7bddb",
             bg="#1f1630",
             font=("Segoe UI", 7),
@@ -644,7 +644,7 @@ class CheatSystemApp:
 
         self.msg_label = tk.Label(
             self.root,
-            text="Ready. Press any Alt+Letter / Alt+Digit / Alt+Shift+Letter hotkey in-game.",
+            text="Ready. Press any Ctrl+Letter / Ctrl+Digit / Ctrl+Shift+Letter hotkey in-game.",
             fg="#9ae6b4",
             bg="#14111d",
             anchor="w",
@@ -746,7 +746,7 @@ class CheatSystemApp:
         if not self.hotkeys_enabled.get():
             self._set_msg("In-game hotkeys paused. Double-click cheats to activate.", "#f7b731")
         elif self.hk_manager.registered_count == len(HOTKEYS):
-            self._set_msg(f"All {len(HOTKEYS)}/{len(HOTKEYS)} in-game Alt hotkeys active!", "#9ae6b4")
+            self._set_msg(f"All {len(HOTKEYS)}/{len(HOTKEYS)} in-game Ctrl hotkeys active!", "#9ae6b4")
         else:
             skipped = ", ".join(self.hk_manager.failed_labels[:6])
             self._set_msg(

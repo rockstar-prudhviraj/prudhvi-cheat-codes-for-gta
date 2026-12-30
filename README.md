@@ -1,6 +1,6 @@
 # Prudhvi Cheat Codes for GTA (Vice City)
 
-A clean, zero-injection **Alt-shortcut cheat system** and printable reference sheet for **Grand Theft Auto: Vice City (PC)** ? mapping all **57 native cheat codes** to fast global keyboard shortcuts.
+A clean, zero-injection **Ctrl-shortcut cheat system** and printable reference sheet for **Grand Theft Auto: Vice City (PC)** ? mapping all **57 native cheat codes** to fast global keyboard shortcuts.
 
 > **Disclaimer:** This repository contains **only** the Python cheat-launcher scripts and cheat-code reference docs. No copyrighted GTA: Vice City game files, executables, assets, or third-party DLL mods are included. You must own a copy of GTA: Vice City for PC.
 
@@ -14,9 +14,9 @@ A clean, zero-injection **Alt-shortcut cheat system** and printable reference sh
 ## Features
 
 - **All 57 native PC cheat codes** mapped to unique, conflict-free shortcuts:
-  - **26 ?** `Alt + Letter` (most popular cheats)
-  - **10 ?** `Alt + Number` (weapons, weather, world, skins)
-  - **21 ?** `Alt + Shift + Letter` (outfits, skins & extra cheats)
+  - **26 ?** `Ctrl + Letter` (most popular cheats)
+  - **10 ?** `Ctrl + Number` (weapons, weather, world, skins)
+  - **21 ?** `Ctrl + Shift + Letter` (outfits, skins & extra cheats)
 - **Zero game modification / zero DLL injection:** Uses standard Win32 `RegisterHotKey` and hardware-scan-code `SendInput` (compatible with both **v1.0** and **v1.1**).
 - **Clean dark GUI:** Search bar, category filter, one-click activate, copy code button, custom code sender, and toggleable global hotkeys.
 - **Fullscreen audio feedback:** Optional short confirmation beep when a cheat is sent (high tone = sent, low tone = game not running).
@@ -59,7 +59,7 @@ Download this repository (Code ? Download ZIP, or `git clone`) and copy these 4 
 - **Option A (Recommended):** Double-click **`LaunchVC_With_Cheats.bat`** ? it starts the cheat system and then launches `gta-vc.exe` automatically.
 - **Option B (Game already open):** Double-click **`Open_Cheat_System.bat`**.
 
-Wait until the status in the top-right shows **`? Connected to gta-vc.exe`** and the bottom bar shows **`All 57/57 in-game Alt hotkeys active!`**.
+Wait until the status in the top-right shows **`? Connected to gta-vc.exe`** and the bottom bar shows **`All 57/57 in-game Ctrl hotkeys active!`**.
 
 ### 3. Activate cheats during gameplay
 - **Via hotkey:** Press any shortcut below while playing (no Enter needed). A short beep confirms it was sent.
@@ -96,98 +96,98 @@ To make your Desktop GTA Vice City shortcut automatically open `LaunchVC_With_Ch
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+H` | `ASPIRINE` | Full Health (also repairs current vehicle) |
-| `Alt+A` | `PRECIOUSPROTECTION` | Full Armor |
-| `Alt+Shift+S` | `ICANTTAKEITANYMORE` | Commit Suicide |
-| `Alt+Shift+E` | `CERTAINDEATH` | Smoke a cigarette |
+| `Ctrl+H` | `ASPIRINE` | Full Health (also repairs current vehicle) |
+| `Ctrl+A` | `PRECIOUSPROTECTION` | Full Armor |
+| `Ctrl+Shift+S` | `ICANTTAKEITANYMORE` | Commit Suicide |
+| `Ctrl+Shift+E` | `CERTAINDEATH` | Smoke a cigarette |
 
 ### Weapons (3)
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+1` | `THUGSTOOLS` | Weapon Set 1 (Light / Thug weapons) |
-| `Alt+2` | `PROFESSIONALTOOLS` | Weapon Set 2 (Medium / Professional weapons) |
-| `Alt+3` | `NUTTERTOOLS` | Weapon Set 3 (Heavy / Minigun, RPG, etc.) |
+| `Ctrl+1` | `THUGSTOOLS` | Weapon Set 1 (Light / Thug weapons) |
+| `Ctrl+2` | `PROFESSIONALTOOLS` | Weapon Set 2 (Medium / Professional weapons) |
+| `Ctrl+3` | `NUTTERTOOLS` | Weapon Set 3 (Heavy / Minigun, RPG, etc.) |
 
 ### Wanted & Law (3)
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+L` | `LEAVEMEALONE` | Clear / Lower Wanted Level |
-| `Alt+U` | `YOUWONTTAKEMEALIVE` | Raise Wanted Level (+2 stars) |
-| `Alt+Shift+C` | `CHASESTAT` | Show Media Attention Level (at 2+ stars) |
+| `Ctrl+L` | `LEAVEMEALONE` | Clear / Lower Wanted Level |
+| `Ctrl+U` | `YOUWONTTAKEMEALIVE` | Raise Wanted Level (+2 stars) |
+| `Ctrl+Shift+C` | `CHASESTAT` | Show Media Attention Level (at 2+ stars) |
 
 ### Vehicles (20)
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+T` | `PANZER` | Spawn Rhino Tank |
-| `Alt+S` | `GETTHEREFAST` | Spawn Sabre Turbo |
-| `Alt+R` | `GETTHEREVERYFASTINDEED` | Spawn Hotring Racer |
-| `Alt+Q` | `GETTHEREAMAZINGLYFAST` | Spawn Hotring Racer #2 |
-| `Alt+V` | `TRAVELINSTYLE` | Spawn Bloodring Banger |
-| `Alt+Shift+G` | `GETTHEREQUICKLY` | Spawn Bloodring Banger (alt) |
-| `Alt+D` | `THELASTRIDE` | Spawn Romero's Hearse |
-| `Alt+C` | `ROCKANDROLLCAR` | Spawn Love Fist Limo |
-| `Alt+J` | `RUBBISHCAR` | Spawn Trashmaster |
-| `Alt+K` | `BETTERTHANWALKING` | Spawn Caddy (Golf Cart) |
-| `Alt+W` | `SEAWAYS` | Cars drive on water (toggle) |
-| `Alt+F` | `COMEFLYWITHME` | Cars fly / low gravity (toggle) |
-| `Alt+G` | `GRIPISEVERYTHING` | Perfect handling & car jump (horn) (toggle) |
-| `Alt+B` | `BIGBANG` | Blow up all nearby vehicles |
-| `Alt+I` | `WHEELSAREALLINEED` | Invisible cars / wheels only (toggle) |
-| `Alt+N` | `GREENLIGHT` | All traffic lights stay green |
-| `Alt+P` | `AHAIRDRESSERSCAR` | All traffic turns pink |
-| `Alt+X` | `IWANTITPAINTEDBLACK` | All traffic turns black |
-| `Alt+Shift+A` | `AIRSHIP` | Fast boats can fly (toggle) |
-| `Alt+Shift+B` | `LOADSOFLITTLETHINGS` | Bigger wheels on sports cars (toggle) |
+| `Ctrl+T` | `PANZER` | Spawn Rhino Tank |
+| `Ctrl+S` | `GETTHEREFAST` | Spawn Sabre Turbo |
+| `Ctrl+R` | `GETTHEREVERYFASTINDEED` | Spawn Hotring Racer |
+| `Ctrl+Q` | `GETTHEREAMAZINGLYFAST` | Spawn Hotring Racer #2 |
+| `Ctrl+V` | `TRAVELINSTYLE` | Spawn Bloodring Banger |
+| `Ctrl+Shift+G` | `GETTHEREQUICKLY` | Spawn Bloodring Banger (alt) |
+| `Ctrl+D` | `THELASTRIDE` | Spawn Romero's Hearse |
+| `Ctrl+C` | `ROCKANDROLLCAR` | Spawn Love Fist Limo |
+| `Ctrl+J` | `RUBBISHCAR` | Spawn Trashmaster |
+| `Ctrl+K` | `BETTERTHANWALKING` | Spawn Caddy (Golf Cart) |
+| `Ctrl+W` | `SEAWAYS` | Cars drive on water (toggle) |
+| `Ctrl+F` | `COMEFLYWITHME` | Cars fly / low gravity (toggle) |
+| `Ctrl+G` | `GRIPISEVERYTHING` | Perfect handling & car jump (horn) (toggle) |
+| `Ctrl+B` | `BIGBANG` | Blow up all nearby vehicles |
+| `Ctrl+I` | `WHEELSAREALLINEED` | Invisible cars / wheels only (toggle) |
+| `Ctrl+N` | `GREENLIGHT` | All traffic lights stay green |
+| `Ctrl+P` | `AHAIRDRESSERSCAR` | All traffic turns pink |
+| `Ctrl+X` | `IWANTITPAINTEDBLACK` | All traffic turns black |
+| `Ctrl+Shift+A` | `AIRSHIP` | Fast boats can fly (toggle) |
+| `Ctrl+Shift+B` | `LOADSOFLITTLETHINGS` | Bigger wheels on sports cars (toggle) |
 
 ### Weather & Time (8)
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+E` | `APLEASANTDAY` | Sunny / clear weather |
-| `Alt+4` | `ALOVELYDAY` | Very sunny weather |
-| `Alt+5` | `ABITDRIEG` | Cloudy / overcast weather |
-| `Alt+O` | `CATSANDDOGS` | Stormy / rainy weather |
-| `Alt+6` | `CANTSEEATHING` | Foggy weather |
-| `Alt+7` | `LIFEISPASSINGMEBY` | Speed up game clock |
-| `Alt+Y` | `ONSPEED` | Faster gameplay speed |
-| `Alt+Z` | `BOOOOOORING` | Slower gameplay speed |
+| `Ctrl+E` | `APLEASANTDAY` | Sunny / clear weather |
+| `Ctrl+4` | `ALOVELYDAY` | Very sunny weather |
+| `Ctrl+5` | `ABITDRIEG` | Cloudy / overcast weather |
+| `Ctrl+O` | `CATSANDDOGS` | Stormy / rainy weather |
+| `Ctrl+6` | `CANTSEEATHING` | Foggy weather |
+| `Ctrl+7` | `LIFEISPASSINGMEBY` | Speed up game clock |
+| `Ctrl+Y` | `ONSPEED` | Faster gameplay speed |
+| `Ctrl+Z` | `BOOOOOORING` | Slower gameplay speed |
 
 ### World & Traffic (7)
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+M` | `FANNYMAGNET` | Women follow Tommy (toggle) |
-| `Alt+8` | `FIGHTFIGHTFIGHT` | Pedestrian riot |
-| `Alt+9` | `OURGODGIVENRIGHTTOBEARARMS` | Pedestrians carry weapons |
-| `Alt+Shift+M` | `MIAMITRAFFIC` | Aggressive drivers |
-| `Alt+Shift+N` | `NOBODYLIKESME` | Pedestrians attack Tommy |
-| `Alt+Shift+W` | `CHICKSWITHGUNS` | Women carry weapons |
-| `Alt+Shift+H` | `HOPINGIRL` | Nearby pedestrians hop in your car |
+| `Ctrl+M` | `FANNYMAGNET` | Women follow Tommy (toggle) |
+| `Ctrl+8` | `FIGHTFIGHTFIGHT` | Pedestrian riot |
+| `Ctrl+9` | `OURGODGIVENRIGHTTOBEARARMS` | Pedestrians carry weapons |
+| `Ctrl+Shift+M` | `MIAMITRAFFIC` | Aggressive drivers |
+| `Ctrl+Shift+N` | `NOBODYLIKESME` | Pedestrians attack Tommy |
+| `Ctrl+Shift+W` | `CHICKSWITHGUNS` | Women carry weapons |
+| `Ctrl+Shift+H` | `HOPINGIRL` | Nearby pedestrians hop in your car |
 
 ### Outfits & Skins (10)
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+0` | `STILLLIKEDRESSINGUP` | Change player skin randomly |
-| `Alt+Shift+L` | `LOOKLIKELANCE` | Play as Lance Vance |
-| `Alt+Shift+Y` | `MYSONISALAWYER` | Play as Ken Rosenberg |
-| `Alt+Shift+K` | `ILOOKLIKEHILARY` | Play as Hilary King |
-| `Alt+Shift+J` | `ROCKANDROLLMAN` | Play as Jezz Torrent (Love Fist) |
-| `Alt+Shift+O` | `ONEARMEDBANDIT` | Play as Phil Cassidy |
-| `Alt+Shift+I` | `IDONTHAVETHEMONEYSONNY` | Play as Sonny Forelli |
-| `Alt+Shift+F` | `FOXYLITTLETHING` | Play as Mercedes Cortez |
-| `Alt+Shift+V` | `WELOVEOURDICK` | Play as Dick (Love Fist) |
-| `Alt+Shift+R` | `CHEATSHAVEBEENCRACKED` | Play as Ricardo Diaz |
+| `Ctrl+0` | `STILLLIKEDRESSINGUP` | Change player skin randomly |
+| `Ctrl+Shift+L` | `LOOKLIKELANCE` | Play as Lance Vance |
+| `Ctrl+Shift+Y` | `MYSONISALAWYER` | Play as Ken Rosenberg |
+| `Ctrl+Shift+K` | `ILOOKLIKEHILARY` | Play as Hilary King |
+| `Ctrl+Shift+J` | `ROCKANDROLLMAN` | Play as Jezz Torrent (Love Fist) |
+| `Ctrl+Shift+O` | `ONEARMEDBANDIT` | Play as Phil Cassidy |
+| `Ctrl+Shift+I` | `IDONTHAVETHEMONEYSONNY` | Play as Sonny Forelli |
+| `Ctrl+Shift+F` | `FOXYLITTLETHING` | Play as Mercedes Cortez |
+| `Ctrl+Shift+V` | `WELOVEOURDICK` | Play as Dick (Love Fist) |
+| `Ctrl+Shift+R` | `CHEATSHAVEBEENCRACKED` | Play as Ricardo Diaz |
 
 ### Fun & Misc (2)
 
 | Shortcut | Cheat Code | Effect |
 | :--- | :--- | :--- |
-| `Alt+Shift+D` | `DEEPFRIEDMARSBARS` | Tommy becomes fat |
-| `Alt+Shift+P` | `PROGRAMMER` | Tommy gets skinny arms & legs |
+| `Ctrl+Shift+D` | `DEEPFRIEDMARSBARS` | Tommy becomes fat |
+| `Ctrl+Shift+P` | `PROGRAMMER` | Tommy gets skinny arms & legs |
 
 ---
 
@@ -196,6 +196,7 @@ To make your Desktop GTA Vice City shortcut automatically open `LaunchVC_With_Ch
 - **No money cheat:** GTA: Vice City has **no built-in money cheat**.
 - **San Andreas codes don't work:** Codes like `HESOYAM`, `AEZAKMI`, `BAGUVIX`, `FULLCLIP`, or `ROCKETMAN` do not exist in Vice City.
 - **Hotkey already in use:** If another app (overlay, screenshot tool, clipboard manager) reserves a shortcut, the bottom status bar reports which ones were skipped; you can still double-click those cheats in the GUI.
+- **Ctrl shortcuts in other apps:** While the cheat window is open with hotkeys enabled, `Ctrl+C`, `Ctrl+V`, `Ctrl+S`, etc. trigger cheats globally instead of copy/paste/save. Uncheck **Enable All 57 In-Game Hotkeys** (or close the window) when not playing.
 - **Avoid double-launching:** `VC_Cheat_System.pyw` does not use a single-instance lock, so don't open `LaunchVC_With_Cheats.bat` twice while the cheat window is already running.
 - **Python not found:** `LaunchVC_With_Cheats.bat` checks `pythonw` on `PATH` and falls back to `%LOCALAPPDATA%\Programs\Python\Python313\pythonw.exe`. If you use a different Python path or version, make sure `pythonw.exe` is added to your `PATH` (or edit line 6 of the `.bat` file).
 - **Exact Vice City spellings:** `ABITDRIEG` (cloudy weather) and `BOOOOOORING` (5 O's, slow gameplay) are intentionally spelled this way to match the original game.
